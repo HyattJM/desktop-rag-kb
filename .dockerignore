@@ -1,0 +1,17 @@
+# Exclude development environments
+venv/
+.venv/
+env/
+.env
+
+# Exclude python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Exclude Git
+.git/
+.gitignore
+
+# IMPORTANT: Do NOT exclude chroma_db/ because we want the pre-built vectors in the container

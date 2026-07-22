@@ -1,0 +1,18 @@
+# Exclude development environments
+venv/
+.venv/
+env/
+.env
+
+# Exclude python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Exclude IDE folders
+.vscode/
+.idea/
+
+# IMPORTANT: Do NOT exclude chroma_db/ because Railway will build from this repository
+# and we want the database to be present at build time without needing to run ingest.py
